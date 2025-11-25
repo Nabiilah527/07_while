@@ -6,8 +6,8 @@ $baris = 1;
 while ($baris <= $jumBaris) {
     echo "<tr>";
     $kolom = 1;
-    while ($kolom <= $jumkolom) {
-        echo"<td>...</td>";
+    while ($kolom <= $jumKolom) { 
+        echo "<td>Baris $baris, Kolom $kolom</td>";
         $kolom++;
     }
     echo "</tr>";
